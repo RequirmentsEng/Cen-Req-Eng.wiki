@@ -1,13 +1,13 @@
-# General Requirment Statement Notes
-## Products and Process Requirments
-## Functional and Nonfunctional Requirments
-## Requirments Construct
-## Charcteristics of Indiual requirment
-## Requirments  language criteria
-## Requirments attributes
+# General Requirement Statement Notes
+## Products and Process Requirements
+## Functional and Nonfunctional Requirements
+## Requirements Construct
+## Characteristics of Individual requirement
+## Requirements  language criteria
+## Requirements attributes
 
 
-# Sample Requirment Statement
-## Characteristics of this individual requirment
-## Requirment language criteria
-## Requirments attrivutes
+# Sample Requirement Statement
+## Characteristics of this individual requirement
+## Requirement language criteria
+## Requirements attributes
