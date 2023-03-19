@@ -1,5 +1,5 @@
 ## Genreal Techniques 
-
+Couldnt find where your website was that I was supposed to use, so I found one from the web for now(https://www.softwaretestinghelp.com/requirements-elicitation-techniques/). Requirments elicilations is the process of obtaining information from stakeholders. So once we are able to have the buisness analyist communicate with the stakeholders and understand their requirments this is elicitaiton. We can elicite requirments either by direct communication or by doing research on those specific stakeholders to get a general idea of what they are going to want.
 ## Examples of Stakeholders
 Users are a typical example, this is the group that comprises the people operating teh software itself, involves lots of people with diffrent roles and requirements. Customers are another example and those are the people that commision the software or are those who represent the target market. Market analysts are those who will establish what the market needs and will act as a proxy customer. Regulators are those who make the software comply to certain regulations so they can be approved for use. Software engineers are those that have interest in developing the software.
 ## Identifitying Stakeholders
