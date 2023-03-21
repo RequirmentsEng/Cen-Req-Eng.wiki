@@ -25,15 +25,6 @@ The end user will be provided with accurate measurements of their land. The user
 Not required for this business from my understanding
 
 
-## 9.2.1     Identification
-a) Metron Surveying & Mapping
-b) revision notice.
-9.2.2 Front matter
-a) a table of contents;
-b) a list of figures; and
-c) a list of tables.
-9.2.3     Definitions
-
 ## Key Resources
 Spell out or define all acronyms and abbreviations used in the documents.
 ABC – Airborne Control. See AIRBORNE CONTROL SURVEY.
