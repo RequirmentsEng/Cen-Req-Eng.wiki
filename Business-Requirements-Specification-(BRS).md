@@ -1,4 +1,19 @@
-9.2.1     Identification
+# System Definition Document /Business Requirements Specification (BRS)
+
+
+## Description
+This is a user document, the SRS is for developers. This should not be a very technical or formal document. This may be written by the user, business analysts, the developer, or a combination.
+
+The motivation for Metron Surveying and Mapping to create this software and why this is being developed and or changed is for many reasons. The old software is much outdated and doesn't work with new systems like windows ten so computers are using things like windows 7 or XP. Which all of these systems could be easily backdoored and or brute forced as they are no longer getting updates from windows. These systems are no longer supported by windows themselves. The old system also doesn't work seamless with the new logging technologies, we must update the system so that we can take accurate surveys. If these surveys are proven to be inaccurate by the customer our company Metron Surveying and Mapping will be held liable and will most likely be sued. In order to pursue new larger clients we must be able to ensure that we will be taking accurate measurements and prove this is reliable. The business has been established for a long time so the name is already well know. The business model has been to always provide accurate measurements, and to do so in a reasonable time. The company never takes on clients when they know they will not be able to get to them without great delays. This has kept the customers very satisfied for a long time as they are never waiting months on end for surveys.
+
+The information elements of the BRS should be specified by the business. Business management should be
+responsible for the content of the specification. The BRS serves as the basis of the stakeholders' active participation in the requirement processes. For example, a business analyst or representative user from the business can review the BRS and discuss the business model or operation, business management can revise the BRS, or a system analyst can review the BRS and discuss potential technical solutions. Typical types of requirements included in the BRS are organizational requirements and business requirements. (Was not provided by business in time)
+
+# FROM EXAMPLE(wasnt sure if this was needed but added it incase)
+As it relates to Standard 29148-2018, this should follow 9.3 Business requirement specification (BRS). This document is sometime created instead of, and sometimes created in addition to, the 9.4 Stakeholder requirements specification (StRS), 9.5 System requirements specification (SyRS), and Annex B Concept of operations (ConOps). 29148 notes that the StRS is often identified with the business requirement specification (BRS) in many industries. Users of this document can combine the StRS with the BRS according to the users’ environment
+
+
+## 9.2.1     Identification
 a) Metron Surveying & Mapping
 b) revision notice.
 9.2.2 Front matter
@@ -6,7 +21,8 @@ a) a table of contents;
 b) a list of figures; and
 c) a list of tables.
 9.2.3     Definitions
-9.2.4 References
+
+## 9.2.4 References
 a) provide a complete list of all documents referenced elsewhere;
 b) identify each document by title, report number (if applicable), date and publishing organization; and
 c) specify the sources from which the references can be obtained.
@@ -18,17 +34,17 @@ ACSM – American Congress on Surveying and Mapping.
 CANC (Land Status Records) – Cancellation, Cancelled.
 
 
-9.3.1 BRS overview
+## 9.3.1 BRS overview
 This subclause defines the normative content of the business requirements specification (BRS). The
 project shall produce the following information item content in accordance with the project’s policies
 with respect to the business requirements specification. Organization of the content such as the order
 and section structure may be selected in accordance with the project’s information management
 policies.
-9.3.2 Business purpose
+## 9.3.2 Business purpose
 Describe at the organization level the reason and background for which the organization is pursuing
 new business or changing the current business in order to fit a new management environment. In this
 context it should describe how the proposed system will contribute to meeting business objectives.
-9.3.3 Business scope
+## 9.3.3 Business scope
 Define the business domain under consideration by:
 a) identifying the business domain by name;
 b) defining the range of business activities included in the business domain concerned. The scope can
