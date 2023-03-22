@@ -64,6 +64,9 @@ ACSM – American Congress on Surveying and Mapping.
 CANC (Land Status Records) – Cancellation, Cancelled.
 
 
+[Sketch and Med Wire frame.pdf](https://github.com/RequirmentsEng/Cen-Req-Eng/files/11035670/Sketch.and.Med.Wire.frame.pdf)
+
+
 
 
 
