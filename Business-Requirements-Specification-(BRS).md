@@ -58,37 +58,12 @@ Their can be many constraints to finishing a surveying project. Things like time
 BRS - Business Requirements Specification
 R&D - Research and Development
 IT - Information Technology
-
-# Description
-This is a user document, the SRS is for developers. This should not be a very technical or formal document. This may be written by the user, business analysts, the developer, or a combination.
-
-
-
-The information elements of the BRS should be specified by the business. Business management should be
-responsible for the content of the specification. The BRS serves as the basis of the stakeholders' active participation in the requirement processes. For example, a business analyst or representative user from the business can review the BRS and discuss the business model or operation, business management can revise the BRS, or a system analyst can review the BRS and discuss potential technical solutions. Typical types of requirements included in the BRS are organizational requirements and business requirements. (Was not provided by business in time)
-
-# FROM EXAMPLE(wasnt sure if this was needed but added it incase)
-As it relates to Standard 29148-2018, this should follow 9.3 Business requirement specification (BRS). This document is sometime created instead of, and sometimes created in addition to, the 9.4 Stakeholder requirements specification (StRS), 9.5 System requirements specification (SyRS), and Annex B Concept of operations (ConOps). 29148 notes that the StRS is often identified with the business requirement specification (BRS) in many industries. Users of this document can combine the StRS with the BRS according to the users’ environment
-
-# System Definition Document
-
-The system definitions will be given by me in this document. I will start by defining the first requirment, the system must be able to accurately log and track surveying inputs on job sites. The software must be user friendly and conductive to executing our logging in a timely manner. The software must track where the user was at when the data was input to ensure that they are on site. The software must allow the user to transfer the data from the device to a desktop computer
-
-# CONOPS
-
-The end user will be provided with accurate measurements of their land. The user in the field will be able to swiftly and accurately convey the lands dimensions to the end user. The users will get a product that is able to take measurements of land, bring those measurements back to the business and be able to accurately send them to the end user. This will allow for all parties to be legally satisfied and not have any issues with there parcels.
-
-# MRD
-
-Not required for this business from my understanding
-
-
-## Key Resources
-Spell out or define all acronyms and abbreviations used in the documents.
 ABC – Airborne Control. See AIRBORNE CONTROL SURVEY.
 ACQ (Land Status Records) – Acquired.
 ACSM – American Congress on Surveying and Mapping. 
 CANC (Land Status Records) – Cancellation, Cancelled.
+
+
 
 
 
