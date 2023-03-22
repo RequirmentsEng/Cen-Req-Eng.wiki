@@ -63,8 +63,14 @@ ACQ (Land Status Records) – Acquired.
 ACSM – American Congress on Surveying and Mapping. 
 CANC (Land Status Records) – Cancellation, Cancelled.
 
+![image](https://user-images.githubusercontent.com/73188618/226787235-3d08da4b-98aa-4ed6-9e3a-90580fdfeccb.png)
 
-[Sketch and Med Wire frame.pdf](https://github.com/RequirmentsEng/Cen-Req-Eng/files/11035670/Sketch.and.Med.Wire.frame.pdf)
+![image](https://user-images.githubusercontent.com/73188618/226787260-b97c3b89-a7c8-4264-bf5a-0347ac1a3741.png)
+
+![image](https://user-images.githubusercontent.com/73188618/226787295-3500c365-7b10-4315-84d2-7540a03661f0.png)
+
+![image](https://user-images.githubusercontent.com/73188618/226787347-4adf1e55-4e91-4ef6-ad32-f3713d340e29.png)
+
 
 
 
